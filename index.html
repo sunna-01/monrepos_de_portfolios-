@@ -6,23 +6,16 @@
         <title>Mon portfolio</title>
         <link rel="stylesheet" href="index.css">
         <link href='https://cdn.boxicons.com/3.0.5/fonts/basic/boxicons.min.css' rel='stylesheet'>
-        <link href='https://cdn.boxicons.com/3.0.5/fonts/brands/boxicons-brands.min.css' rel='stylesheet'>
-        <link href='https://cdn.boxicons.com/3.0.5/fonts/basic/boxicons.min.css' rel='stylesheet'>
-        <link href='https://cdn.boxicons.com/3.0.5/fonts/basic/boxicons.min.css' rel='stylesheet'>
-        <link href='https://cdn.boxicons.com/3.0.5/fonts/basic/boxicons.min.css' rel='stylesheet'>
-        <link href='https://cdn.boxicons.com/3.0.5/fonts/basic/boxicons.min.css' rel='stylesheet'>
-        <link href='https://cdn.boxicons.com/3.0.6/fonts/basic/boxicons.min.css' rel='stylesheet'>
         <link href='https://cdn.boxicons.com/3.0.6/fonts/brands/boxicons-brands.min.css' rel='stylesheet'>
-        
-        
-
-        
-
+    
     </head>
     <body>
 
         <header>
-            <h1>NAYOH Fadilatou</h1>
+         <h1>NAYOH Fadilatou</h1>
+            <div class="menu-toggle" id="menu-toggle">
+              <i class='bx bx-menu'></i>
+          </div> 
             <nav>
                 <ul>
                     <li><a href="#acceuil">Acceuil</a></li>
@@ -32,7 +25,7 @@
                     <li><a href="#competence">Compétences</a></li>
                     <li><a href="#concact">Contact</a></li>
                 </ul>
-                <button>Télécharger le CV</button>
+                <a href="CV/CV_dev.pdf"><button>Télécharger le CV</button></a>
     
             </nav>
 
@@ -41,13 +34,14 @@
     <main >
      <section class="acceuil" id="acceuil">
         <div class="texte">
-            <h4>Fadila's TECH</h4> <br> 
+            <h4>Fadila's <span>TECH</span></h4> <br> 
             <h2> Bienvenue, je suis NAYOH Fadilatou</h2> <br>
             <p>Etudiante de troisième année de <strong>dévéloppemnt d'application </strong> 
             à <abbr title="Ecole Supérieure de l'Informatique Bussiness et Administration"> ESIBA</abbr>
             </p> <br>
-            <button class="btn_cv">En savoir plus...</button>
-            <button class="btn_projet">Mes Projets</button>
+         <a href="CV/CV_dev.pdf"><button class="btn_cv">En savoir plus...</button></a>
+         
+            <a href="#mesRealisation"><button class="btn_projet" >Mes Projets</button></a>
         </div>
          <div class="image"> <img class="image1" src="fille.jpg" alt="photo" width="500px"></div>   
      </section>
@@ -88,24 +82,30 @@
        </div>
 
         <div class="mes_services">
-            <div class="service_design">
+        <div class="service_design">
+            <div class="bordure">
                 <div class="icone"> <i class='bxr  bx-sparkles'></i> </div>
+            
                 <h2>Design</h2>
                 <p>Je possède des compétences de base en design graphique avec Canva, que j’utilise pour créer des affiches, bannières, présentations et visuels adaptés aux besoins des projets</p>   
-           </div>
+            </div>
+        </div>
 
-            <div class="service_developpement">
+        <div class="service_developpement">
+            <div class="bordure">
                 <div class="icone"><i class='bxr  bx-col-resize'></i> </div>
                 <h2>Dévéloppement Web</h2>
-                <p>Développement de sites web simples et responsives avec HTML, CSS et JavaScript : création de pages, mise en forme moderne et ajout de petites fonctionnalités interactives.</p>   
-           </div>
+                <p>Développement de sites web simples et responsives avec HTML, CSS et JavaScript : création de pages, mise en forme moderne et ajout de petites fonctionnalités interactives.</p> 
+            </div>
+        </div>
 
-            <div class="service_formation">
+        <div class="service_formation">
+            <div class="bordure">
                 <div class="icone"><i class='bxr  bx-address-book'></i> </div>
                 <h2>Formation</h2>
                 <p>Je propose des séances de formation bénévoles en informatique afin d’accompagner les novices dans leurs premiers pas : prise en main de l’ordinateur, outils numériques, bases du web, etc</p>   
            </div>
-            
+        </div> 
         
         </div>
 
@@ -235,8 +235,8 @@
             <ul class="social-icons">
                 <h3>suivez moi sur les réseaux sociaux</h3>
                  <li><a href=""><i class='bxl  bx-facebook-circle'></i> </a></li>
-                 <li><a href=""><i class='bxl  bx-instagram'></i> </a></li>
-                 <li><a href=""><i class='bxl  bx-linkedin'></i> </a></li>
+                 <li><a href=""><i class='bxl bx-instagram'></i> </a></li>
+                 <li><a href=""><i class='bxl bx-linkedin'></i> </a></li>
             </ul>
             </div>
         </div>
@@ -244,6 +244,7 @@
             <p>&copy; 2025 NAYOH Fadilatou . All rights reserved</p>
         </div>
     </footer>
+<script src="index.js"></script>
 
     </body>
 </html>
